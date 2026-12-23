@@ -225,6 +225,4 @@ Tested across **50 diverse resume layouts** during development:
 
 * [ ] **Enterprise ATS Integration** (Greenhouse, Lever) for corporate recruiters.
 
-## 📄 License
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+ PROJECT SCREENSHOT-https://github.com/LikeABoss32/HIREMATE.AI/blob/main/HIREMATE.pdf
